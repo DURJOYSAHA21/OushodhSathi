@@ -1,6 +1,5 @@
 # OushodhSathi (ওষুধসাথী) — Frontend Prototype
 
-> **Your Bangla Voice Assistant for Safer Pharmacy Services.**
 
 Frontend-only React + TypeScript + Vite application implementing the complete OushodhSathi UI/UX plan (interactive frontend application with illustrative sample datasets and no backend).
 
@@ -21,8 +20,3 @@ Frontend-only React + TypeScript + Vite application implementing the complete Ou
 - `/app/catalogue` — Trusted Medicine Catalogue
 - `/app/settings` — Settings & Language/Voice Preferences
 
-## Run Locally
-```bash
-npm install
-npm run dev
-```
