@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --os-primary: #1F9D83;
+    --os-primary-soft: #2BB89C;
+    --os-primary-dark: #167E69;
+    --os-soft-green: #E6F7F1;
+    --os-bg: #F5F8F7;
+    --os-text: #243B35;
+  }
+
+  html {
+    font-family: 'Inter', 'Noto Sans Bengali', system-ui, -apple-system, sans-serif;
+    background-color: #F5F8F7;
+    color: #243B35;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-image:
+      radial-gradient(at 10% 0%, rgba(53, 201, 171, 0.08) 0px, transparent 45%),
+      radial-gradient(at 92% 8%, rgba(221, 243, 235, 0.55) 0px, transparent 40%);
+    background-attachment: fixed;
+  }
+}
+
+.font-serif-accent {
+  font-family: 'Instrument Serif', Georgia, 'Noto Sans Bengali', serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.bg-hero-grid {
+  background-color: #F3FBF8;
+  background-image:
+    linear-gradient(to right, rgba(31, 157, 131, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(31, 157, 131, 0.08) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+@keyframes wave-bar {
+  0%, 100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 1.6s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+.animate-wave-bar {
+  animation: wave-bar 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+.animate-float-slow {
+  animation: float-slow 5s ease-in-out infinite;
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="osLogoGrad" x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#35C9AB"/>
+      <stop offset="100%" stop-color="#1E9E84"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="14" fill="url(#osLogoGrad)"/>
+  <path d="M24 11.5C18.201 11.5 13.5 16.201 13.5 22V24.5C13.5 26.1569 14.8431 27.5 16.5 27.5H17.2C18.3046 27.5 19.2 26.6046 19.2 25.5V21C19.2 19.8954 18.3046 19 17.2 19H15.8C16.9778 15.75 20.192 13.5 24 13.5C27.808 13.5 31.0222 15.75 32.2 19H30.8C29.6954 19 28.8 19.8954 28.8 21V25.5C28.8 26.6046 29.6954 27.5 30.8 27.5H31.5C33.1569 27.5 34.5 26.1569 34.5 24.5V22C34.5 16.201 29.799 11.5 24 11.5Z" fill="#E8FBF4"/>
+  <rect x="21.2" y="20.5" width="5.6" height="13.5" rx="2.8" fill="#FFFFFF"/>
+  <path d="M19.2 31.5C19.2 34.2614 21.349 36.5 24 36.5C26.651 36.5 28.8 34.2614 28.8 31.5" stroke="#E8FBF4" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="35.5" cy="12.5" r="5" fill="#FFFFFF"/>
+  <path d="M35.5 10.2V14.8M33.2 12.5H37.8" stroke="#1E9E84" stroke-width="2" stroke-linecap="round"/>
+</svg>
