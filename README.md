@@ -44,7 +44,7 @@
 In compliance with **Section 7.2** of the Aethermind 2026 Official Rulebook, all AI tools, open-source libraries, fonts, and external media assets used in this Round 1 frontend repository are listed below:
 
 ### AI Tools Used
-- **Google Antigravity (Gemini):** Used as an AI coding assistant to help scaffold React/TypeScript components, styling, bilingual (`EN / বাংলা`) UI copy, and static sample data structures.
+- **Google Antigravity (Gemini):** Used as an AI coding assistant 
 - **ChatGPT:** Used during early product planning and frontend sitemap design.
 - *No AI-generated images or videos are included in this repository.*
 
