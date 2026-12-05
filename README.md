@@ -44,7 +44,7 @@
 In compliance with **Section 7.2** of the Aethermind 2026 Official Rulebook, all AI tools, open-source libraries, fonts, and external media assets used in this Round 1 frontend repository are listed below:
 
 ### AI Tools Used
-- **Google Antigravity (Gemini):** Used as an AI coding assistant 
+- **Google Antigravity (Gemini):** Used as an AI coding assistant to help scaffold React/TypeScript components, styling, bilingual (`EN / বাংলা`) UI copy, and static sample data structures.
 - **ChatGPT:** Used during early product planning and frontend sitemap design.
 - *No AI-generated images or videos are included in this repository.*
 
@@ -54,7 +54,7 @@ In compliance with **Section 7.2** of the Aethermind 2026 Official Rulebook, all
 - [TypeScript](https://www.typescriptlang.org/) (Apache-2.0 License)
 - [Vite](https://vite.dev/) (MIT License)
 - [Tailwind CSS](https://tailwindcss.com/) (MIT License)
-- [Lucide React](https://lucide.dev/) (ISC License)
+
 
 ### Typography
 - [Google Fonts](https://fonts.google.com/): `Inter`, `Noto Sans Bengali`, and `Instrument Serif` (SIL Open Font License 1.1).
