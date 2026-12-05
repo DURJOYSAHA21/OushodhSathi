@@ -9,13 +9,6 @@
 
 **Safety Boundary:** OushodhSathi does not diagnose customers, prescribe medicines, or recommend antibiotics based on symptoms. The licensed pharmacist remains responsible for all dispensing decisions.
 
-## Round 1 Submission Scope (Compliance Notice)
-
-In accordance with **Section 3.2** and **Section 5.3** of the Aethermind 2026 Official Rulebook:
-- This repository contains **only the Round 1 frontend-only UI prototype and documentation**.
-- **No backend server, database schema, external API integration, or AI/ML model implementation** is included prior to December 11, 2026 at 12:00 PM.
-- All screens operate purely in the browser using static client-side sample records (`src/data/mockMedicines.ts`) and local React state (`src/context/AppContext.tsx`).
-
 ## UN SDG Alignment
 
 - **SDG 3 — Good Health and Well-Being (Target 3.8):** *Achieve universal health coverage, including financial risk protection, access to quality essential health-care services and access to safe, effective, quality and affordable essential medicines and vaccines for all.*
