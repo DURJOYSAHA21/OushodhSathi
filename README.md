@@ -44,18 +44,7 @@ In accordance with **Section 3.2** and **Section 5.3** of the Aethermind 2026 Of
 - `/app/catalogue` — Trusted Medicine Catalogue
 - `/app/settings` — Settings, Language (`EN / বাংলা`) & Voice Preferences
 
-## Run Locally
 
-```bash
-npm install
-npm run dev
-```
-
-Build for production:
-
-```bash
-npm run build
-```
 
 ## AI, Open-Source Libraries & External Asset Disclosures (Section 7.2)
 
